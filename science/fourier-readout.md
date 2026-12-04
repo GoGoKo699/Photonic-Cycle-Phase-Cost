@@ -6,7 +6,7 @@ Apply the discrete Fourier transform to the $`n`$ occupied modes and count every
 ```math
 p_u(k)=\frac{1+2u\cos(2\pi k/n)}{n}.
 ```
-This follows because the normalized trace of $`R^j(A+uB)`$ is zero except at $`j=0,1,-1`$ modulo $`n`$. The matching sum has no term equal to a nonidentity cyclic shift. For $`n=4`$, the shift by two uses opposite-mode swaps, which are outside the cycle matching sum. For $`n>4`$, a shift either has non-involutory cycles or swaps vertices separated by more than one. At $`j=\pm1`$ the signal term is $`u`$. The modular Fisher information at $`u=0`$ is exactly $`\sum_k(2\cos(2\pi k/n))^2/n=2`$. For the binary decision use the likelihood of the two signs. A simple mean of the cosine also gives the correct shot-cost order. Detected loss contributes a common outcome in either rule.
+This follows because the normalized trace of $`R^j(A+uB)`$ is zero except at $`j=0,1,-1`$ modulo $`n`$. The matching sum has no term equal to a nonidentity cyclic shift. For $`n=4`$, the shift by two uses opposite-mode swaps, which are outside the cycle matching sum. For $`n\gt 4`$, a shift either has non-involutory cycles or swaps vertices separated by more than one. At $`j=\pm1`$ the signal term is $`u`$. The modular Fisher information at $`u=0`$ is exactly $`\sum_k(2\cos(2\pi k/n))^2/n=2`$. For the binary decision use the likelihood of the two signs. A simple mean of the cosine also gives the correct shot-cost order. Detected loss contributes a common outcome in either rule.
 
 ## Complete occupation record
 
@@ -41,7 +41,7 @@ J_{\mathrm F}=\mathbb E_Q[b^2/a_n]
 =2+\mathbb E_Q[b^2(a_n-1)^2/a_n]
 =2+O(s^2)
 ```
-uniformly over all $`n`$ as $`s\to0`$. The middle equality follows by expanding $`1/a_n=1-(a_n-1)+(a_n-1)^2/a_n`$. For any $`r<1/2`$, one also has $`2\le J_{\mathrm F}\le 2/(1-2s)`$.
+uniformly over all $`n`$ as $`s\to0`$. The middle equality follows by expanding $`1/a_n=1-(a_n-1)+(a_n-1)^2/a_n`$. For any $`r\lt 1/2`$, one also has $`2\le J_{\mathrm F}\le 2/(1-2s)`$.
 
 ## Exact limit at fixed overlap
 
@@ -54,7 +54,7 @@ The linear term is $`tG_n+v\overline{G_n}`$, the quadratic term is $`-tv+o_{\mat
 a_\infty(G)=\sum_{k\ge0}(-s)^k L_k(|G|^2)
 =\frac{1}{1+s}\exp\left(\frac{s|G|^2}{1+s}\right).
 ```
-The equality follows from the geometric binomial series for each power of $`|G|^2`$; the double sum is absolutely convergent for fixed $`G`$ and $`s<1`$. The finite truncation convergence and the uniform mean-square tail justify the law limit.
+The equality follows from the geometric binomial series for each power of $`|G|^2`$; the double sum is absolutely convergent for fixed $`G`$ and $`s\lt 1`$. The finite truncation convergence and the uniform mean-square tail justify the law limit.
 
 The residue $`\sum_j y_j\bmod n`$ is uniform and independent of the first $`n-1`$ labels. Omitting the last root changes $`G_n`$ by at most $`1/\sqrt n`$. Thus the residue phase and $`G`$ are independent in the joint limit, and the coefficient argument gives the same independence with $`a_\infty(G)`$. Since $`a_n\ge1-2s`$, bounded convergence in law applies to $`\mathbb E_Q[b^2/a_n]`$. The squared magnitude $`|G|^2`$ is exponentially distributed with mean one, so the exact limit is
 ```math

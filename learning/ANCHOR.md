@@ -19,7 +19,7 @@ The terminology and section numbers follow the [v1 PDF](https://arxiv.org/pdf/26
 |---|---|---|
 | Internal states $`\rho_j`$ and Gram entries $`G_{jk}`$ for pure inputs | $`\rho_j=\vert\psi_j\rangle\langle\psi_j\vert`$ and $`G_{jk}=\langle\psi_j\vert\psi_k\rangle`$ | One independently prepared pure photon in each of $`n`$ distinct inputs |
 | External state $`\Omega_{\mathrm{ext}}(\rho)`$ | Spatial density matrix $`(A\pm r^nB)/n!`$ on the permutation sector for a complete batch | $`A`$ contains the identity and disjoint neighbor swaps. $`B`$ is the sum of the two orientations of the ring shift. |
-| Cyclic invariant $`\operatorname{Tr}(\rho_1\cdots\rho_n)`$ | Signed full-loop product $`\pm r^n`$ | The two hypotheses agree on overlap magnitudes and on every proper subset. |
+| Cyclic invariant $`\mathrm{Tr}(\rho_1\cdots\rho_n)`$ | Signed full-loop product $`\pm r^n`$ | The two hypotheses agree on overlap magnitudes and on every proper subset. |
 | Occupation phases using ports numbered from one | Residue $`K=\sum_{j=0}^{n-1} j m_j\pmod n`$ on zero-based output ports | Each detected photon contributes its port index. The real part of the shift eigenphase is $`\cos(2\pi K/n)`$. |
 
 ## Work a four-port example

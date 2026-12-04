@@ -5,8 +5,8 @@
 | Regime | Result |
 | --- | --- |
 | $`nr^4=O(1)`$ | Fourier counting and optimal reduced-spatial measurements both use $`\Theta((\eta^n r^{2n})^{-1})`$ batches at fixed error. |
-| $`nr^4\to a<\infty`$ | The full Fourier counts and their modular residue retain the same fraction $`e^{-a}`$ of the available spatial information. |
-| Fixed $`0<r<1/2`$ | Optimal spatial information grows exponentially in $`n`$ with a computable rate $`\gamma(r)>0`$. Full Fourier counts yield only a bounded improvement over the modular statistic. |
+| $`nr^4\to a\lt \infty`$ | The full Fourier counts and their modular residue retain the same fraction $`e^{-a}`$ of the available spatial information. |
+| Fixed $`0\lt r\lt 1/2`$ | Optimal spatial information grows exponentially in $`n`$ with a computable rate $`\gamma(r)\gt 0`$. Full Fourier counts yield only a bounded improvement over the modular statistic. |
 | Flat-amplitude passive networks | Even with full counts and adaptive settings, the optimum fixed-error order is $`\Theta((\eta r^2)^{-n})`$. |
 
 Losing any photon removes the phase dependence. On a surviving preparation, apply the $`n`$-mode Fourier transform and compute the sum of the detected output indices modulo $`n`$. Its cosine is an explicit scored measurement. The sharp comparison comes from the information of the entire reduced spatial state, which gives the improved fixed-overlap budget $`\Theta((\eta r^2 e^{\gamma(r)})^{-n})`$. A pinned set of finite path matrices gives upper and lower bounds on $`\gamma(r)`$ with interval width decreasing as the inverse path length.

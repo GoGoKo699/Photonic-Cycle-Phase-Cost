@@ -23,7 +23,7 @@ The eigenvalues of $`X`$ thus give the two-sided bound
 1+\frac{s^2}{(1-q)^3}.
 ```
 
-To close the cycle add the wrap edge to the $`n`$-vertex path. Its matching contribution has relative norm at most $`w=s/\lambda^2<1`$ because removing both endpoints costs two path extensions. Therefore $`A`$ is between $`(1-q)(1-w)H_{n-1}`$ and $`(1+q)(1+w)H_{n-1}`$ in operator order, with $`H_{n-1}`$ embedded by fixing one vertex. Since neither $`R^2`$ nor $`R^{-2}`$ fixes that vertex,
+To close the cycle add the wrap edge to the $`n`$-vertex path. Its matching contribution has relative norm at most $`w=s/\lambda^2\lt 1`$ because removing both endpoints costs two path extensions. Therefore $`A`$ is between $`(1-q)(1-w)H_{n-1}`$ and $`(1+q)(1+w)H_{n-1}`$ in operator order, with $`H_{n-1}`$ embedded by fixing one vertex. Since neither $`R^2`$ nor $`R^{-2}`$ fixes that vertex,
 ```math
 \tau(B^2H_{n-1}^{-1})=2Z_{n-1}.
 ```
@@ -33,7 +33,7 @@ Taking inverses and tracing against $`B^2\succeq0`$ proves
 \ \le\ J_n\ \le\
 \frac{2Z_{n-1}}{(1-q)(1-w)} .
 ```
-Consequently $`\log(J_n/2)=(n-2)s^2(1+O(s))+O(s)`$ as $`s\to0`$, uniformly in $`n\ge4`$. If $`nr^4\to a<\infty`$, then $`J_n\to2e^a`$. If $`r\to0`$ and $`nr^4\to\infty`$, then $`\log(J_n/2)\sim nr^4`$.
+Consequently $`\log(J_n/2)=(n-2)s^2(1+O(s))+O(s)`$ as $`s\to0`$, uniformly in $`n\ge4`$. If $`nr^4\to a\lt \infty`$, then $`J_n\to2e^a`$. If $`r\to0`$ and $`nr^4\to\infty`$, then $`\log(J_n/2)\sim nr^4`$.
 
 ## Exact fixed-overlap growth rate
 
@@ -43,10 +43,10 @@ c_r Z_m Z_n\le Z_{m+n}\le C_r Z_m Z_n,\qquad
 c_r=1+\frac{s^2}{(1+q)^4(1+w)},\qquad
 C_r=1+\frac{w^2}{1-w}.
 ```
-For the lower bound one uses $`\lVert Y^{-1}\rVert\le(1+q)^2/s`$. All constants are finite for fixed $`r<1/2`$. Superadditivity of $`\log Z_k`$, subadditivity of $`\log Z_k+\log C_r`$, and iteration on multiples of $`k`$ yield the rate and its finite certificate:
+For the lower bound one uses $`\lVert Y^{-1}\rVert\le(1+q)^2/s`$. All constants are finite for fixed $`r\lt 1/2`$. Superadditivity of $`\log Z_k`$, subadditivity of $`\log Z_k+\log C_r`$, and iteration on multiples of $`k`$ yield the rate and its finite certificate:
 ```math
 \gamma(r)=\lim_{k\to\infty}\frac{\log Z_k}{k},\qquad
 \frac{\log Z_k+\log c_r}{k}\le \gamma(r)\le
 \frac{\log Z_k+\log C_r}{k}.
 ```
-The interval width is $`O_r(1/k)`$. This is a finite evaluation procedure using a regular representation of size $`k!`$; it makes no efficient implementation claim. The comparison to the cycle gives $`J_n=\exp(n\gamma(r)+O_r(1))`$, with $`\gamma(r)>0`$. The one-edge bounds also imply $`\gamma(r)=r^4(1+O(r^2))`$ near zero.
+The interval width is $`O_r(1/k)`$. This is a finite evaluation procedure using a regular representation of size $`k!`$; it makes no efficient implementation claim. The comparison to the cycle gives $`J_n=\exp(n\gamma(r)+O_r(1))`$, with $`\gamma(r)\gt 0`$. The one-edge bounds also imply $`\gamma(r)=r^4(1+O(r^2))`$ near zero.

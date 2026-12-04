@@ -2,7 +2,7 @@
 
 ## Specimens and receiver
 
-A preparation sends one photon into each of $`n\ge4`$ labeled spatial input modes. Its internal state is the product of pure rays $`\lvert\phi_j\rangle`$. Adjacent rays have overlap amplitude $`0<r<1/2`$ on the cycle $`C_n`$. All other off-diagonal overlaps vanish. The phase of the cyclic product is either $`0`$ or $`\pi`$, with equal priors. The Gram matrix is strictly positive by diagonal dominance under either promise. Internal degrees of freedom and the loss environment are inaccessible.
+A preparation sends one photon into each of $`n\ge4`$ labeled spatial input modes. Its internal state is the product of pure rays $`\lvert\phi_j\rangle`$. Adjacent rays have overlap amplitude $`0\lt r\lt 1/2`$ on the cycle $`C_n`$. All other off-diagonal overlaps vanish. The phase of the cyclic product is either $`0`$ or $`\pi`$, with equal priors. The Gram matrix is strictly positive by diagonal dominance under either promise. Internal degrees of freedom and the loss environment are inaccessible.
 
 The passive receiver can apply a lossless spatial interferometer within each preparation and measure the output occupation numbers. Later optical settings can depend on previous classical records. For the unrestricted comparison, the receiver is given the reduced spatial density operator of each preparation. Arbitrary POVMs on such operators, including joint measurements over their tensor products, are allowed. Coherent mixing of raw photons from different preparations would act before the separate internal traces and is outside this comparison.
 
@@ -35,4 +35,4 @@ Then $`A`$ has minimum eigenvalue $`Z_C`$. To see the lower bound, assign each r
 
 A repeated edge label is the event that both its endpoints select it. Its probability is $`s`$. Adjacent such events are disjoint, and events on vertex-disjoint edges are independent. Inclusion–exclusion for no repeated label gives the matching sum with edge weight $`-s`$. The path recurrence with roots $`\lambda_\pm`$, closed with the wrap edge, gives $`Z_C`$ for this sum. All remaining label multisets have positive operator contributions, proving $`A\succeq Z_C I`$. The alternating vector assigns the sign of the permutation to each string. Every swap acts as minus one on it, so $`A`$ attains $`Z_C`$ on this vector.
 
-In particular $`2\epsilon/Z_C`$ tends to zero at fixed $`r<1/2`$ or along $`r\to0`$. The inequality $`r<\lambda_+`$ for $`r<1/2`$ makes the likelihood expansion uniform.
+In particular $`2\epsilon/Z_C`$ tends to zero at fixed $`r\lt 1/2`$ or along $`r\to0`$. The inequality $`r\lt \lambda_+`$ for $`r\lt 1/2`$ makes the likelihood expansion uniform.

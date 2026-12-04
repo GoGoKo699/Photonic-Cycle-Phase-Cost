@@ -244,6 +244,6 @@ Read the [educational anchor and worked example](ANCHOR.md) alongside this map. 
 
 **Question.** What do the three receivers establish about photonic phase calibration?
 
-**Understanding target.** Combine the critical spatial coefficient with the residue and full-count coefficients to explain the common limiting efficiency $`e^{-a}`$ in the regime $`nr^4\to a`$. At fixed overlap, distinguish the Fourier receiver from the unrestricted spatial benchmark and identify the separate question of optimality over other passive networks.
+**Understanding target.** Combine the critical spatial coefficient with the residue and full-count coefficients to explain the common limiting efficiency $`e^{-a}`$ in the regime $`nr^4\to a`$. At fixed overlap, distinguish the Fourier receiver from the unrestricted spatial benchmark and explain the same shot-cost order for all flat-amplitude passive networks, and identify the separate question of optimality for non-flat networks.
 
 **Dependencies and connection.** M12 and M22–M29. This joins the physical promise, measurement design, and converse into the complete result. [Scientific account](../science/README.md)
