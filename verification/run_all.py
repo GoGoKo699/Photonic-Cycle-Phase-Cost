@@ -10,6 +10,11 @@ from pathlib import Path
 import numpy as np
 from scipy.linalg import eigvalsh, solve
 
+if __package__:
+    from .threshold_readout import run as check_threshold_readout
+else:
+    from threshold_readout import run as check_threshold_readout
+
 
 def input_gram(n, overlap, phase_sign):
     gram = np.eye(n)
@@ -190,12 +195,20 @@ def main():
         for n in (4, 5, 6)
         for overlap in (0.15, 0.35, 0.49)
     ]
-    payload = json.dumps({"status": "passed", "cases": results}, indent=2) + "\n"
+    threshold_cases = check_threshold_readout()
+    payload = json.dumps({
+        "status": "passed",
+        "cases": results,
+        "threshold_cases": threshold_cases,
+    }, indent=2) + "\n"
     if args.output is None:
         print(payload, end="")
     else:
         args.output.write_text(payload, encoding="utf-8")
-        print(f"{len(results)} cases passed. Results written to {args.output}.")
+        print(
+            f"{len(results)} cycle cases and {len(threshold_cases)} threshold cases passed. "
+            f"Results written to {args.output}."
+        )
 
 
 if __name__ == "__main__":

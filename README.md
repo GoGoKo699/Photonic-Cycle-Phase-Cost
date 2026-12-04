@@ -6,6 +6,7 @@
 | --- | --- |
 | $`nr^4=O(1)`$ | Fourier counting and optimal reduced-spatial measurements both use $`\Theta((\eta^n r^{2n})^{-1})`$ batches at fixed error. |
 | $`nr^4\to a\lt \infty`$ | The full Fourier counts and their modular residue retain the same fraction $`e^{-a}`$ of the available spatial information. |
+| Weak overlap and $`M/n^2\to\alpha\in(0,\infty)`$ | Equal Fourier fanout retains the optimal fraction $`e^{-1/(2\alpha)}`$ of the full Fourier Fisher information with ideal threshold detectors. |
 | Fixed $`0\lt r\lt 1/2`$ | Optimal spatial information grows exponentially in $`n`$ with a computable rate $`\gamma(r)\gt 0`$. Full Fourier counts yield only a bounded improvement over the modular statistic. |
 | Flat-amplitude passive networks | Even with full counts and adaptive settings, the optimum fixed-error order is $`\Theta((\eta r^2)^{-n})`$. |
 
@@ -16,14 +17,19 @@ Losing any photon removes the phase dependence. On a surviving preparation, appl
 - [Model, exact spatial states and loss](science/model.md)
 - [Inverse-trace proof and fixed-overlap exponent](science/spatial-information.md)
 - [Fourier count laws and flat-amplitude converse](science/fourier-readout.md)
+- [Sharp threshold-detector limit and equal fanout](science/threshold-readout.md)
 - [Shot costs and limiting error curve](science/sampling-cost.md)
 - [Related work and attribution](references/RELATED_WORK.md)
 
-The arbitrary spatial comparison concerns the reduced state of each preparation. The optical model operates within each preparation and excludes coherent mixing of raw photons across batches. The optimal shot cost for general non-flat passive networks remains open.
+The arbitrary spatial comparison concerns the reduced state of each preparation. The optical model operates within each preparation and excludes coherent mixing of raw photons across batches. At fixed nonzero overlap, the optimal shot cost for general non-flat passive networks remains open.
+
+## Sister project
+
+[NOON Threshold Readout](https://github.com/GoGoKo699/NOON-Threshold-Readout) studies the sign of a two-branch optical cat using the same passive threshold hardware. Its critical limit concerns total variation and is attained by one-arm fanout. The cycle theorem concerns Fisher information and is attained by equal fanout. [Cycle and NOON comparison](https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/main/science/cycle-comparison.md)
 
 ## Learn the project
 
-The [educational bridge](learning/ANCHOR.md) follows Kotowski et al., *Characterizing Photonic Partial Distinguishability Through Gram-Matrix Tomography*. The [30 milestones](learning/MILESTONES.md) connect partial distinguishability, cyclic phase measurements and statistical testing to the inverse-trace and count-law proofs. The [reading guide](llms.txt) maps questions to the authoritative accounts.
+The [educational bridge](learning/ANCHOR.md) follows Kotowski et al., *Characterizing Photonic Partial Distinguishability Through Gram-Matrix Tomography*. The [30 milestones](learning/MILESTONES.md) connect partial distinguishability, cyclic phase measurements and statistical testing to the inverse-trace, count-law, and threshold proofs. The [reading guide](llms.txt) maps questions to the authoritative accounts.
 
 ## Reproduce the finite checks
 
@@ -32,7 +38,7 @@ python -m pip install -r verification/requirements.txt
 python verification/run_all.py
 ```
 
-The [verification notes](verification/README.md) describe the independent Gram and matching constructions, the loss-sector checks, and the full occupation calculations for small instances.
+The [verification notes](verification/README.md) describe the independent Gram and matching constructions, the loss-sector checks, the full occupation calculations, and six threshold cases covering unequal fanout and loss.
 
 ## Purpose and contact
 

@@ -1,6 +1,6 @@
 # Project understanding map
 
-The 30 milestones are common to all readers. The 12 background milestones connect the physical batch, the graph of overlaps, and the statistical comparison. The 18 result milestones develop the spatial converse, both Fourier readouts, and the final cost law.
+The 30 milestones are common to all readers. The 12 background milestones connect the physical batch, the graph of overlaps, and the statistical comparison. The 18 result milestones develop the spatial converse, Fourier and threshold readout, and the final cost law.
 
 Read the [educational anchor and worked example](ANCHOR.md) alongside this map. Milestone targets point to the [scientific account](../science/README.md) for complete statements and derivations.
 
@@ -66,9 +66,9 @@ Read the [educational anchor and worked example](ANCHOR.md) alongside this map. 
 
 **Question.** What is discarded when the count pattern is replaced by its residue?
 
-**Understanding target.** Different occupation patterns can share a residue. Explain that measuring full counts, keeping their residue, and measuring a different spatial observable provide three distinct information benchmarks.
+**Understanding target.** Different occupation patterns can share a residue or the same click support. Contrast computing a residue from full counts with recovering one directly from the support when exactly n distinct detectors click.
 
-**Dependencies and connection.** M02, M07. The central efficiency comparison measures this loss of access quantitatively. [Fourier readout](../science/fourier-readout.md)
+**Dependencies and connection.** M02, M07. The measurement determines which information benchmark applies. [Fourier readout](../science/fourier-readout.md) · [Threshold readout](../science/threshold-readout.md)
 
 ### M09 Weak signal and the likelihood score
 
@@ -230,7 +230,7 @@ Read the [educational anchor and worked example](ANCHOR.md) alongside this map. 
 
 **Understanding target.** Use the Hellinger affinity to bracket the cost for fixed error. Under the local limit, track the log likelihood mean and variance to obtain the asymptotic Gaussian testing error.
 
-**Dependencies and connection.** M09–M10, M17–M18, M24–M27. This step promotes local sensitivity to a sharp operational comparison. [Sampling cost](../science/sampling-cost.md)
+**Dependencies and connection.** M09–M10, M17–M18, M24–M27. For threshold detection, form the score against the baseline of the observed support, including lost shots. [Sampling cost](../science/sampling-cost.md)
 
 ### M29 Every prepared batch counts
 
@@ -238,12 +238,12 @@ Read the [educational anchor and worked example](ANCHOR.md) alongside this map. 
 
 **Understanding target.** Combine the common lower-count sector with the complete-batch information and the loop amplitude r to the power n. Read the matched critical-scale budget $`\Theta((\eta^n r^{2n})^{-1})`$ in counted preparations and convert to photons by multiplying by the batch size.
 
-**Dependencies and connection.** M11, M15, M22–M28. This connects the physical losses to the provable resource law. [Sampling cost](../science/sampling-cost.md)
+**Dependencies and connection.** M11, M15, M22–M28. For threshold readout, explain why n clicks certify intact arrival and supply the leading information with equal fanout. [Sampling cost](../science/sampling-cost.md) · [Threshold readout](../science/threshold-readout.md)
 
 ### M30 The efficiency transition and its scope
 
-**Question.** What do the three receivers establish about photonic phase calibration?
+**Question.** How do the overlap and detector limits jointly determine information?
 
-**Understanding target.** Combine the critical spatial coefficient with the residue and full-count coefficients to explain the common limiting efficiency $`e^{-a}`$ in the regime $`nr^4\to a`$. At fixed overlap, distinguish the Fourier receiver from the unrestricted spatial benchmark and explain the same shot-cost order for all flat-amplitude passive networks, and identify the separate question of optimality for non-flat networks.
+**Understanding target.** Combine the critical spatial coefficient with the residue and full-count coefficients to explain the common limiting efficiency $`e^{-a}`$ in the regime $`nr^4\to a`$. At fixed overlap, distinguish the Fourier receiver from the unrestricted spatial benchmark and explain the same shot-cost order for all flat-amplitude passive networks, and identify the remaining fixed-overlap question for non-flat networks. At weak overlap, derive the collision-free fraction $`e^{-1/(2\alpha)}`$ at $`M/n^2\to\alpha`$. Explain how the marked-collision bound and orthogonality show that unequal fanout and other static passive networks cannot increase it.
 
-**Dependencies and connection.** M12 and M22–M29. This joins the physical promise, measurement design, and converse into the complete result. [Scientific account](../science/README.md)
+**Dependencies and connection.** M12 and M22–M29. This joins the physical promise, measurement design, and converse into the complete result. [Scientific account](../science/README.md) · [Threshold converse](../science/threshold-readout.md)
