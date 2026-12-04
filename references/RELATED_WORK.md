@@ -6,4 +6,6 @@
 
 [Quantum Holonomy Sampling](https://github.com/GoGoKo699/Quantum-Holonomy-Sampling/blob/dce62110af50c8c8f714a4864e1d987dae3db057/science/model.md) studies the same loop phase with labeled quantum state registers and separately callable sources. Its [coherent-block comparison](https://github.com/GoGoKo699/Quantum-Holonomy-Sampling/blob/dce62110af50c8c8f714a4864e1d987dae3db057/science/block-information.md) includes a sparse four-cycle. The present receiver instead sees the spatial degrees of freedom of one fixed $`n`$-photon batch, which gives an exponential preparation budget and a distinct information crossover in growing $`n`$.
 
+[NOON Threshold Readout](https://github.com/GoGoKo699/NOON-Threshold-Readout) gives the sharp critical total-variation law for interpreting threshold records of a two-branch NOON state. The cycle asks for Fisher information from one photon in each occupied input. Its arbitrary-network converse uses a marked-collision calculation and the [dependency-graph Poisson bound of Arratia, Goldstein and Gordon](https://doi.org/10.1214/aop/1176991491). [Cycle threshold theorem](../science/threshold-readout.md)
+
 See the [structured bibliography](references.bib).

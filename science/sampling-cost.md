@@ -26,6 +26,18 @@ For the sequences above, $`\max|\epsilon S|\to0`$ uniformly, by the baseline flo
 
 At critical scaling $`nr^4\to a\lt \infty`$, the two Fourier informations tend to $`2`$ and $`J_n\to 2e^a`$. For fixed target error $`\delta\in(0,1/2)`$, the asymptotic optimal shot count is $`[\Phi^{-1}(1-\delta)]^2/(p\epsilon^2 J)`$. This follows by sandwiching the target error with the normal limit at constants just above and below its unique crossing. The Fourier receiver therefore needs $`e^a`$ times as many prepared batches as the best reduced-spatial receiver, including the limiting equality at $`a=0`$.
 
+## Quadratic threshold-detector budget
+
+For a threshold record, use the charged-shot score, defined by the derivative divided by the full baseline including losses. The same affinity bounds and likelihood limit apply with $`pJ`$ replaced by the Fisher information of that record. Loss and collision can produce the same output on finite shots, so the charged-shot score uses the mixed baseline directly.
+
+When $`nr^4=O(1)`$ and $`M/n^2\to\alpha\in(0,\infty)`$, the optimum over static passive threshold receivers has charged-shot information $`2\eta^n e^{-1/(2\alpha)}(1+o(1))`$. Equal Fourier fanout attains it using the records with $`n`$ clicks. At target error $`\delta`$, the optimal static threshold shot count is therefore
+
+```math
+\frac{[\Phi^{-1}(1-\delta)]^2 e^{1/(2\alpha)}}{2\eta^n r^{2n}}\,(1+o(1)).
+```
+
+At the same loss, this is $`e^{1/(2\alpha)}`$ times the full Fourier number-resolving shot count asymptotically. [Threshold proof](threshold-readout.md)
+
 ## Optimum over flat-amplitude networks
 
 For every fixed flat-amplitude optical setting the bound $`J\le 2/(1-2r^2)\le4`$ holds. Therefore the conditional affinity after any common classical history is at least $`1-4p\epsilon^2`$, including when the next setting is randomized. Summing path likelihoods recursively gives transcript affinity at least $`(1-4p\epsilon^2)^m`$. The same total variation bound proves the matching shot lower bound for adaptive flat-amplitude networks. The Fourier modular test achieves this order for all $`0\lt r\lt 1/2`$, uniformly in $`r`$ in the asymptotic shot scale. For $`r\to0`$ the per-setting upper information bound tends to $`2`$. This identifies a physical class for which the fixed-overlap exponential gap persists, while leaving arbitrary passive networks outside this converse.

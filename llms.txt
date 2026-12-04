@@ -8,6 +8,7 @@
 - [State, mode permutations and inaccessible loss sectors](science/model.md)
 - [Optimal spatial Fisher information and exact exponent](science/spatial-information.md)
 - [Modular and full Fourier laws, and flat-amplitude networks](science/fourier-readout.md)
+- [Sharp Fisher information with threshold detectors, equal fanout, and independent loss](science/threshold-readout.md)
 - [Prepared-shot rates and limiting likelihood error](science/sampling-cost.md)
 - [Attribution and nearest comparisons](references/RELATED_WORK.md)
 
@@ -17,4 +18,4 @@
 - [30 milestones](learning/MILESTONES.md)
 - [Finite checks and commands](verification/README.md)
 
-Adjacent overlap is an amplitude r. The matching weight is s=r², the binary cycle coefficient is ±rⁿ, and loss retention is ηⁿ. General spatial measurements are on the separate reduced states. The flat-amplitude converse includes adaptive optical settings but does not extend to all passive networks.
+Adjacent overlap is an amplitude r. The matching weight is s=r², the binary cycle coefficient is ±rⁿ, and loss retention is ηⁿ. General spatial measurements are on the separate reduced states. With nr⁴ bounded and M/n² approaching a finite positive value α, the threshold converse covers all static passive isometries with vacuum ancillas and gives the optimal fraction exp(−1/(2α)) of the number-resolving Fourier information. The fixed-overlap converse covers adaptive settings within the flat-amplitude class.
