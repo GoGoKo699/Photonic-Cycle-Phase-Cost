@@ -1,0 +1,20 @@
+# Photonic Cycle Phase Cost
+
+> Shot cost for distinguishing opposite internal-state cycle phases with spatial photon measurements.
+
+## Scientific routes
+
+- [Question and result summary](README.md)
+- [State, mode permutations and inaccessible loss sectors](science/model.md)
+- [Optimal spatial Fisher information and exact exponent](science/spatial-information.md)
+- [Modular and full Fourier laws, and flat-amplitude networks](science/fourier-readout.md)
+- [Prepared-shot rates and limiting likelihood error](science/sampling-cost.md)
+- [Attribution and nearest comparisons](references/RELATED_WORK.md)
+
+## Study and reproduce
+
+- [Anchor and notation bridge](learning/ANCHOR.md)
+- [30 milestones](learning/MILESTONES.md)
+- [Finite checks and commands](verification/README.md)
+
+Adjacent overlap is an amplitude r. The matching weight is s=r², the binary cycle coefficient is ±rⁿ, and loss retention is ηⁿ. General spatial measurements are on the separate reduced states. The flat-amplitude converse includes adaptive optical settings but does not extend to all passive networks.
