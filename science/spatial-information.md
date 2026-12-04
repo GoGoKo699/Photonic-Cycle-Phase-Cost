@@ -49,4 +49,4 @@ For the lower bound one uses $`\lVert Y^{-1}\rVert\le(1+q)^2/s`$. All constants 
 \frac{\log Z_k+\log c_r}{k}\le \gamma(r)\le
 \frac{\log Z_k+\log C_r}{k}.
 ```
-The interval width is $`O_r(1/k)`$. This is a finite evaluation procedure using a regular representation of size $`k!`$; it makes no efficient implementation claim. The comparison to the cycle gives $`J_n=\exp(n\gamma(r)+O_r(1))`$, with $`\gamma(r)\gt 0`$. The one-edge bounds also imply $`\gamma(r)=r^4(1+O(r^2))`$ near zero.
+The interval width is $`O_r(1/k)`$. This is a finite evaluation procedure using a regular representation of size $`k!`$. The comparison to the cycle gives $`J_n=\exp(n\gamma(r)+O_r(1))`$, with $`\gamma(r)\gt 0`$. The one-edge bounds also imply $`\gamma(r)=r^4(1+O(r^2))`$ near zero.

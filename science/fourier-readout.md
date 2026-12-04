@@ -54,7 +54,7 @@ The linear term is $`tG_n+v\overline{G_n}`$, the quadratic term is $`-tv+o_{\mat
 a_\infty(G)=\sum_{k\ge0}(-s)^k L_k(|G|^2)
 =\frac{1}{1+s}\exp\left(\frac{s|G|^2}{1+s}\right).
 ```
-The equality follows from the geometric binomial series for each power of $`|G|^2`$; the double sum is absolutely convergent for fixed $`G`$ and $`s\lt 1`$. The finite truncation convergence and the uniform mean-square tail justify the law limit.
+The equality follows from the geometric binomial series for each power of $`|G|^2`$. The double sum is absolutely convergent for fixed $`G`$ and $`s\lt 1`$. The finite truncation convergence and the uniform mean-square tail justify the law limit.
 
 The residue $`\sum_j y_j\bmod n`$ is uniform and independent of the first $`n-1`$ labels. Omitting the last root changes $`G_n`$ by at most $`1/\sqrt n`$. Thus the residue phase and $`G`$ are independent in the joint limit, and the coefficient argument gives the same independence with $`a_\infty(G)`$. Since $`a_n\ge1-2s`$, bounded convergence in law applies to $`\mathbb E_Q[b^2/a_n]`$. The squared magnitude $`|G|^2`$ is exponentially distributed with mean one, so the exact limit is
 ```math

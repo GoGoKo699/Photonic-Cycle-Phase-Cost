@@ -9,7 +9,7 @@
 | Fixed $`0\lt r\lt 1/2`$ | Optimal spatial information grows exponentially in $`n`$ with a computable rate $`\gamma(r)\gt 0`$. Full Fourier counts yield only a bounded improvement over the modular statistic. |
 | Flat-amplitude passive networks | Even with full counts and adaptive settings, the optimum fixed-error order is $`\Theta((\eta r^2)^{-n})`$. |
 
-Losing any photon removes the phase dependence. On a surviving preparation, apply the $`n`$-mode Fourier transform and compute the sum of the detected output indices modulo $`n`$. Its cosine is an explicit scored measurement. The sharp comparison comes from the information of the entire reduced spatial state, which gives the improved fixed-overlap budget $`\Theta((\eta r^2 e^{\gamma(r)})^{-n})`$. A pinned set of finite path matrices gives upper and lower bounds on $`\gamma(r)`$ with interval width decreasing as the inverse path length.
+Losing any photon removes the phase dependence. On a surviving preparation, apply the $`n`$-mode Fourier transform and compute the sum of the detected output indices modulo $`n`$. Its cosine is an explicit scored measurement. The sharp comparison comes from the information of the entire reduced spatial state, which gives the improved fixed-overlap budget $`\Theta((\eta r^2 e^{\gamma(r)})^{-n})`$. Finite path calculations give upper and lower bounds on $`\gamma(r)`$ with interval width decreasing as the inverse path length.
 
 ## Read the science
 
