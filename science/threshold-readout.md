@@ -12,16 +12,16 @@ Equal fanout after the Fourier transform attains the supremum asymptotically. Un
 
 ## Fourier achievability
 
-Under the distinguishable reference, use iid uniform detector labels on $`M_0=n\lfloor M/n\rfloor`$ active modes. Each Fourier output has $`\lfloor M/n\rfloor`$ equal-weight children, each inheriting the phase $`\xi=\exp(2\pi i y/n)`$ of its parent $`y`$. The full-record derivative divided by its reference probability is $`b=2\operatorname{Re}\prod_i\xi_i`$. The [Fourier baseline formula](fourier-readout.md#uniform-floor-and-finite-information) gives $`J_{\mathrm{PNR,F}}=2+O(r^4)`$.
+Under the distinguishable reference, use iid uniform detector labels on $`M_0=n\lfloor M/n\rfloor`$ active modes. Each Fourier output has $`\lfloor M/n\rfloor`$ equal-weight children, each inheriting the phase $`\xi=\exp(2\pi i y/n)`$ of its parent $`y`$. The full-record derivative divided by its reference probability is $`b=2\mathrm{Re}\prod_i\xi_i`$. The [Fourier baseline formula](fourier-readout.md#uniform-floor-and-finite-information) gives $`J_{\mathrm{PNR,F}}=2+O(r^4)`$.
 
-Exactly $`n`$ clicks identify the cycle phase from the support. Their distinguishable probability is $`(M_0)_n/M_0^n\to e^{-1/(2\alpha)}`$. Their contribution to reference information is twice that probability plus $`o(1)`$. Indeed $`b^2=2+2\operatorname{Re}\prod_i \xi_i^2`$. The final draw has mean zero phase square. Restricting it to fresh labels changes the average by $`O(n/M_0)`$. The baseline transfer below applies to this record after merging all other outcomes. The converse then shows that the remaining collision outcomes contribute $`o(1)`$ for equal fanout.
+Exactly $`n`$ clicks identify the cycle phase from the support. Their distinguishable probability is $`(M_0)_n/M_0^n\to e^{-1/(2\alpha)}`$. Their contribution to reference information is twice that probability plus $`o(1)`$. Indeed $`b^2=2+2\mathrm{Re}\prod_i \xi_i^2`$. The final draw has mean zero phase square. Restricting it to fresh labels changes the average by $`O(n/M_0)`$. The baseline transfer below applies to this record after merging all other outcomes. The converse then shows that the remaining collision outcomes contribute $`o(1)`$ for equal fanout.
 
 ## Arbitrary passive receiver
 
-For isometry $`U`$, put $`p_{ja}=|U_{aj}|^2`$, $`z_{ja}=\overline{U_{aj}}U_{a,j+1}`$, $`w_j=\sum_a|z_{ja}|`$, $`W=\prod_jw_j`$, $`q_{ja}=|z_{ja}|/w_j`$, and $`\xi_{ja}=z_{ja}/|z_{ja}|`$, with cyclic input indices. Choose unit phases at zero entries. If any $`w_j=0`$ the derivative is zero. Otherwise let $`Y_j`$ be independent draws of laws $`q_j`$, let $`C`$ be their support, and set $`X=\prod_j\xi_{jY_j}`$. Orthogonality gives $`\mathbb E_{q_j}\xi_j=0`$. The derivative at $`C`$ equals $`2W\mathbb P_q(C)\operatorname{Re}\mathbb E_q[X\mid C]`$. For each ordered output, the absolute oriented signal is the geometric mean of probabilities under the original intensity columns and the cyclically shifted columns. These two laws have the same support distribution $`P_I`$. Cauchy–Schwarz on each support yields $`P_I(C)\ge W\mathbb P_q(C)`$. Hence
+For isometry $`U`$, put $`p_{ja}=|U_{aj}|^2`$, $`z_{ja}=\overline{U_{aj}}U_{a,j+1}`$, $`w_j=\sum_a|z_{ja}|`$, $`W=\prod_jw_j`$, $`q_{ja}=|z_{ja}|/w_j`$, and $`\xi_{ja}=z_{ja}/|z_{ja}|`$, with cyclic input indices. Choose unit phases at zero entries. If any $`w_j=0`$ the derivative is zero. Otherwise let $`Y_j`$ be independent draws of laws $`q_j`$, let $`C`$ be their support, and set $`X=\prod_j\xi_{jY_j}`$. Orthogonality gives $`\mathbb E_{q_j}\xi_j=0`$. The derivative at $`C`$ equals $`2W\mathbb P_q(C)\mathrm{Re}\mathbb E_q[X\mid C]`$. For each ordered output, the absolute oriented signal is the geometric mean of probabilities under the original intensity columns and the cyclically shifted columns. These two laws have the same support distribution $`P_I`$. Cauchy–Schwarz on each support yields $`P_I(C)\ge W\mathbb P_q(C)`$. Hence
 
 ```math
-J_I\le4W\,\mathbb E_q[(\operatorname{Re}\mathbb E_q[X\mid C])^2].
+J_I\le4W\,\mathbb E_q[(\mathrm{Re}\mathbb E_q[X\mid C])^2].
 ```
 
 It suffices to analyze subsequences with $`W`$ bounded below. The physical-baseline step treats $`W\to0`$. A positive lower bound on $`W`$ gives bounded intensity energy $`E=\sum_j\|\sqrt{p_j}-\sqrt{p_{j+1}}\|_2^2=2\sum_j(1-w_j)`$.
@@ -30,7 +30,7 @@ It suffices to analyze subsequences with $`W`$ bounded below. The physical-basel
 
 Reveal the unordered detector pairs for $`k=\lfloor\sqrt n\rfloor`$ disjoint adjacent input pairs, plus the support of the remaining $`m=n-2k`$ labels. Their union recovers $`C`$. Bounded $`E`$ supplies enough disjoint good pairs $`j,j+1`$ with both consecutive Hellinger distances $`o(1)`$, uniformly by a slowly vanishing cutoff. Their laws $`q_j,q_{j+1}`$ are close in total variation to $`p_j`$. Also $`\mathbb E_{q_j}(\xi_j\xi_{j+1})=o(1)`$, since the phases telescope to the phase difference of columns $`j,j+2`$, and the weights are close to $`\sqrt{p_jp_{j+2}}`$, which gives zero by orthogonality.
 
-For iid pair draws of law $`q_j`$, with $`f=\xi_j`$, $`g=\xi_{j+1}`$, the conditional phase is $`V=(f(a)g(b)+f(b)g(a))/2`$ and $`\mathbb E V^2=[\mathbb E f^2\,\mathbb E g^2+(\mathbb E fg)^2]/2`$. Its modulus is at most $`1/2+o(1)`$, also for the actual two laws. For continuity, express the complex moment by three projected-square norms of bounded real variables. Each squared norm is the supremum of $`\mathbb E(2hX-h^2)`$ over real record functions $`h`$ of matching bound, and is Lipschitz in total variation. The augmented posterior factors by independence. Its squared-modulus moment is at most $`\mathbb E|H_*|^2`$, for $`H_*`$ the collision-record posterior phase of the remaining labels. Its unconjugated second moment has modulus at most $`(1/2+o(1))^k`$. The identity $`4(\operatorname{Re} V)^2=2|V|^2+2\operatorname{Re} V^2`$ bounds $`J_I`$ by $`2W\mathbb E|H_*|^2+o(1)`$.
+For iid pair draws of law $`q_j`$, with $`f=\xi_j`$, $`g=\xi_{j+1}`$, the conditional phase is $`V=(f(a)g(b)+f(b)g(a))/2`$ and $`\mathbb E V^2=[\mathbb E f^2\,\mathbb E g^2+(\mathbb E fg)^2]/2`$. Its modulus is at most $`1/2+o(1)`$, also for the actual two laws. For continuity, express the complex moment by three projected-square norms of bounded real variables. Each squared norm is the supremum of $`\mathbb E(2hX-h^2)`$ over real record functions $`h`$ of matching bound, and is Lipschitz in total variation. The augmented posterior factors by independence. Its squared-modulus moment is at most $`\mathbb E|H_*|^2`$, for $`H_*`$ the collision-record posterior phase of the remaining labels. Its unconjugated second moment has modulus at most $`(1/2+o(1))^k`$. The identity $`4(\mathrm{Re} V)^2=2|V|^2+2\mathrm{Re} V^2`$ bounds $`J_I`$ by $`2W\mathbb E|H_*|^2+o(1)`$.
 
 ### Bound the complex collision posterior
 
@@ -53,7 +53,7 @@ Q_j(1-b_j)=\sum_a q_{ja}\bar q_a|\xi_{ja}-\mu_j|^2
 \ge \frac{(\sum_a q_{ja}|\xi_{ja}-\mu_j|)^2}{L_j}\ge\frac1{L_j}.
 ```
 
-The last step uses $`|\xi-\mu|\ge1-\operatorname{Re}(\bar\xi\mu)`$ and $`\sum_a q_{ja}\xi_{ja}=0`$. Since $`\sum_j L_j\le mM'`$, a second Cauchy–Schwarz shows $`\Lambda\ge m^2/(2M')+o(1)`$. This proves the required complex-posterior bound.
+The last step uses $`|\xi-\mu|\ge1-\mathrm{Re}(\bar\xi\mu)`$ and $`\sum_a q_{ja}\xi_{ja}=0`$. Since $`\sum_j L_j\le mM'`$, a second Cauchy–Schwarz shows $`\Lambda\ge m^2/(2M')+o(1)`$. This proves the required complex-posterior bound.
 
 ## Weak-overlap baseline transfer
 
