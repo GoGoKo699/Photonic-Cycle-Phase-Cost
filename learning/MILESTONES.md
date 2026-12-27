@@ -1,6 +1,6 @@
 # Project understanding map
 
-The 30 milestones are common to all readers. The 12 background milestones connect the physical batch, the graph of overlaps, and the statistical comparison. The 18 result milestones develop the spatial converse, Fourier and threshold readout, and the final cost law.
+The 30 milestones are common to all readers. The 12 background milestones connect the physical batch, the graph of overlaps, and the statistical comparison. The 18 result milestones develop the spatial converse, Fourier and threshold readout, and the cost of imperfect detectors.
 
 Read the [educational anchor and worked example](ANCHOR.md) alongside this map. Milestone targets point to the [scientific account](../science/README.md) for complete statements and derivations.
 
@@ -66,7 +66,7 @@ Read the [educational anchor and worked example](ANCHOR.md) alongside this map. 
 
 **Question.** What is discarded when the count pattern is replaced by its residue?
 
-**Understanding target.** Different occupation patterns can share a residue or the same click support. Contrast computing a residue from full counts with recovering one directly from the support when exactly n distinct detectors click.
+**Understanding target.** Different occupation patterns can share a residue or the same click support. Explain why exactly n distinct clicks from ideal detectors determine the residue. Give two histories with that same click record once a spurious click is possible.
 
 **Dependencies and connection.** M02, M07. The measurement determines which information benchmark applies. [Fourier readout](../science/fourier-readout.md) · [Threshold readout](../science/threshold-readout.md)
 
@@ -92,7 +92,7 @@ Read the [educational anchor and worked example](ANCHOR.md) alongside this map. 
 
 **Understanding target.** Move identical input-independent attenuation in front of a passive network and group records by surviving photon number. The probability of retaining every photon is the single-photon transmissivity raised to the batch size.
 
-**Dependencies and connection.** M01–M02, M08. This identifies the retention probability while preserving the cost of discarded preparations. [Model](../science/model.md)
+**Dependencies and connection.** M01–M02, M08. This identifies the retention probability. Distinguish physical survival from the evidence a noisy detector supplies for it. [Model](../science/model.md)
 
 ### M12 The complete binary question
 
@@ -212,7 +212,7 @@ Read the [educational anchor and worked example](ANCHOR.md) alongside this map. 
 
 **Question.** What prevents rare count patterns from overturning the weak-overlap result?
 
-**Understanding target.** Trace how a positive integral representation bounds the Fourier baseline away from zero uniformly in the number of ports for r bounded away from one half. Character orthogonality then controls the mean-square deviation from the distinguishable baseline.
+**Understanding target.** Trace how the average over identical-pair assignments bounds the Fourier baseline away from zero uniformly in the number of ports for r bounded away from one half. Character orthogonality then controls the mean-square deviation from the distinguishable baseline.
 
 **Dependencies and connection.** M25. A uniform pointwise bound allows the calculation to use reciprocal probabilities. [Fourier readout](../science/fourier-readout.md)
 
@@ -222,7 +222,7 @@ Read the [educational anchor and worked example](ANCHOR.md) alongside this map. 
 
 **Understanding target.** Identify the centered Fourier-root sum that has a Gaussian limit under the distinguishable baseline, and the role of its asymptotic independence from the residue. Use the inverse-moment calculation to obtain the fixed-overlap full-record coefficient $`2(1+r^2)^2/(1+2r^2)`$.
 
-**Dependencies and connection.** M23–M26. The optical record gains a finite factor while the spatial benchmark can improve exponentially. [Fourier readout](../science/fourier-readout.md)
+**Dependencies and connection.** M23–M26. At weak overlap with $`nr^4\to a`$, recover the efficiency $`e^{-a}`$. At fixed overlap compare the shot order of flat-amplitude networks with the exponentially improved spatial benchmark. The general non-flat case remains open. [Fourier readout](../science/fourier-readout.md)
 
 ### M28 From information to testing error
 
@@ -230,7 +230,7 @@ Read the [educational anchor and worked example](ANCHOR.md) alongside this map. 
 
 **Understanding target.** Use the Hellinger affinity to bracket the cost for fixed error. Under the local limit, track the log likelihood mean and variance to obtain the asymptotic Gaussian testing error.
 
-**Dependencies and connection.** M09–M10, M17–M18, M24–M27. For threshold detection, form the score against the baseline of the observed support, including lost shots. [Sampling cost](../science/sampling-cost.md)
+**Dependencies and connection.** M09–M10, M17–M18, M24–M27. For threshold detection, form the score against the baseline of the observed support, including lost shots and spurious clicks. [Sampling cost](../science/sampling-cost.md)
 
 ### M29 Every prepared batch counts
 
@@ -238,12 +238,12 @@ Read the [educational anchor and worked example](ANCHOR.md) alongside this map. 
 
 **Understanding target.** Combine the common lower-count sector with the complete-batch information and the loop amplitude r to the power n. Read the matched critical-scale budget $`\Theta((\eta^n r^{2n})^{-1})`$ in counted preparations and convert to photons by multiplying by the batch size.
 
-**Dependencies and connection.** M11, M15, M22–M28. For threshold readout, explain why n clicks certify intact arrival and supply the leading information with equal fanout. [Sampling cost](../science/sampling-cost.md) · [Threshold readout](../science/threshold-readout.md)
+**Dependencies and connection.** M11, M15, M22–M28. With ideal detectors explain why n clicks certify intact arrival. At weak overlap, derive the fraction $`e^{-1/(2\alpha)}`$ at $`M/n^2\to\alpha`$ and see how the marked-collision bound excludes better passive designs. [Sampling cost](../science/sampling-cost.md) · [Threshold readout](../science/threshold-readout.md)
 
-### M30 The efficiency transition and its scope
+### M30 When more detectors hurt
 
-**Question.** How do the overlap and detector limits jointly determine information?
+**Question.** Why can a smaller active detector array yield better precision even when it produces more collisions?
 
-**Understanding target.** Combine the critical spatial coefficient with the residue and full-count coefficients to explain the common limiting efficiency $`e^{-a}`$ in the regime $`nr^4\to a`$. At fixed overlap, distinguish the Fourier receiver from the unrestricted spatial benchmark and explain the same shot-cost order for all flat-amplitude passive networks, and identify the remaining fixed-overlap question for non-flat networks. At weak overlap, derive the collision-free fraction $`e^{-1/(2\alpha)}`$ at $`M/n^2\to\alpha`$. Explain how the marked-collision bound and orthogonality show that unequal fanout and other static passive networks cannot increase it.
+**Understanding target.** Separate the clean histories from all histories with exactly $`n`$ clicks. Show how the probability of each group enters the information and why losses reduce the optimal active width for equal Fourier splitting. For the general passive bound, explain why collisions constrain heavily used ports and false clicks constrain lightly used ports. Check why two vanishing phase moments exclude concentration around two points. Distinguish the three necessary and sufficient scales at weak overlap from the still open optimal constant at positive dark intensity.
 
-**Dependencies and connection.** M12 and M22–M29. This joins the physical promise, measurement design, and converse into the complete result. [Scientific account](../science/README.md) · [Threshold converse](../science/threshold-readout.md)
+**Dependencies and connection.** M12 and M22–M29. This connects the prepared-shot law to a detector design and to its limits. [Dark counts](../science/dark-counts.md) · [Finite tests](../verification/README.md#independent-dark-count-checks)
