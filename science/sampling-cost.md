@@ -30,13 +30,21 @@ At critical scaling $`nr^4\to a\lt \infty`$, the two Fourier informations tend t
 
 For a threshold record, use the charged-shot score, defined by the derivative divided by the full baseline including losses. The same affinity bounds and likelihood limit apply with $`pJ`$ replaced by the Fisher information of that record. Loss and collision can produce the same output on finite shots, so the charged-shot score uses the mixed baseline directly.
 
-When $`nr^4=O(1)`$ and $`M/n^2\to\alpha\in(0,\infty)`$, the optimum over static passive threshold receivers has charged-shot information $`2\eta^n e^{-1/(2\alpha)}(1+o(1))`$. Equal Fourier fanout attains it using the records with $`n`$ clicks. At target error $`\delta`$, the optimal static threshold shot count is therefore
+For ideal threshold detectors with $`nr^4=O(1)`$ and $`M/n^2\to\alpha\in(0,\infty)`$, the optimum over static passive threshold receivers has charged-shot information $`2\eta^n e^{-1/(2\alpha)}(1+o(1))`$. Equal Fourier fanout attains it using the records with $`n`$ clicks. At target error $`\delta`$, the optimal static threshold shot count is therefore
 
 ```math
 \frac{[\Phi^{-1}(1-\delta)]^2 e^{1/(2\alpha)}}{2\eta^n r^{2n}}\,(1+o(1)).
 ```
 
 At the same loss, this is $`e^{1/(2\alpha)}`$ times the full Fourier number-resolving shot count asymptotically. [Threshold proof](threshold-readout.md)
+
+With independent dark clicks the full-record information already includes loss. In the [equal-fanout limit](dark-counts.md#model-and-results) write $`J_{\mathrm{click}}`$ for that positive limit. The required number of preparations at fixed target error is
+
+```math
+\frac{[\Phi^{-1}(1-\delta)]^2}{r_n^{2n}J_{\mathrm{click}}}\,(1+o(1)).
+```
+
+There is no further survival factor. Relative to intact Fourier counting the shot multiplier is $`e^{x+b}F(xb)`$. At weak overlap, a static passive threshold design can keep this multiplier bounded precisely under the [three noise and budget conditions](dark-counts.md#model-and-results). If information tends to zero along a subsequence, the affinity bound rules out a bounded multiplier there. The best positive-dark constant over passive networks is undetermined.
 
 ## Optimum over flat-amplitude networks
 

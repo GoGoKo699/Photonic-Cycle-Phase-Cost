@@ -9,6 +9,7 @@
 - [Optimal spatial Fisher information and exact exponent](science/spatial-information.md)
 - [Modular and full Fourier laws, and flat-amplitude networks](science/fourier-readout.md)
 - [Sharp Fisher information with threshold detectors, equal fanout, and independent loss](science/threshold-readout.md)
+- [Dark-count contamination, full information for equal Fourier fanout, optimum active width and the arbitrary passive noise threshold](science/dark-counts.md)
 - [Prepared-shot rates and limiting likelihood error](science/sampling-cost.md)
 - [Attribution and nearest comparisons](references/RELATED_WORK.md)
 
@@ -18,4 +19,6 @@
 - [30 milestones](learning/MILESTONES.md)
 - [Finite checks and commands](verification/README.md)
 
-Adjacent overlap is an amplitude r. The matching weight is s=r², the binary cycle coefficient is ±rⁿ, and loss retention is ηⁿ. General spatial measurements are on the separate reduced states. With nr⁴ bounded and M/n² approaching a finite positive value α, the threshold converse covers all static passive isometries with vacuum ancillas and gives the optimal fraction exp(−1/(2α)) of the number-resolving Fourier information. The fixed-overlap converse covers adaptive settings within the flat-amplitude class.
+Adjacent overlap is an amplitude r. The matching weight is s=r², the binary cycle coefficient is ±rⁿ, and intact survival probability is ηⁿ. General spatial measurements are on the separate reduced states. With ideal threshold detectors, nr⁴ bounded and M/n² approaching a finite positive value α, the threshold converse covers all static passive isometries with vacuum ancillas and gives the optimal fraction exp(−1/(2α)) of the number-resolving Fourier information. The fixed-overlap converse covers adaptive settings within the flat-amplitude class.
+
+Under independent unflagged dark counts of probability d per detector, nonvanishing Fisher information about the signed coefficient at weak overlap requires and suffices that M=Ω(n²), d=O(1/n²) and 1−η=O(1/n). At active width αn², with n²d→c and n(1−η)→γ, equal Fourier fanout retains fraction exp(−x−b)/F(xb) of the intact Fourier information, where x=γ+1/(2α), b=cα and F(y)=Σ yʲ/(j!)². This formula also covers fixed overlap below one half. The sharp positive-dark constant for general passive networks remains open.

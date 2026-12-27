@@ -11,8 +11,10 @@ import numpy as np
 from scipy.linalg import eigvalsh, solve
 
 if __package__:
+    from .dark_counts import run as check_dark_counts
     from .threshold_readout import run as check_threshold_readout
 else:
+    from dark_counts import run as check_dark_counts
     from threshold_readout import run as check_threshold_readout
 
 
@@ -200,13 +202,14 @@ def main():
         "status": "passed",
         "cases": results,
         "threshold_cases": threshold_cases,
+        "dark_counts": check_dark_counts(),
     }, indent=2) + "\n"
     if args.output is None:
         print(payload, end="")
     else:
         args.output.write_text(payload, encoding="utf-8")
         print(
-            f"{len(results)} cycle cases and {len(threshold_cases)} threshold cases passed. "
+            f"{len(results)} cycle cases and {len(threshold_cases)} threshold cases plus dark-count checks passed. "
             f"Results written to {args.output}."
         )
 
